@@ -9,7 +9,7 @@ from pymongo import MongoClient, DESCENDING
 from pymongo.server_api import ServerApi
 
 # ── Read URI from .env or environment ─────────────────────────────────────────
-MONGO_URI = os.environ.get('MONGO_URI', '')
+MONGO_URI = os.environ.get('MONGO_URI', 'your mangodb url')
 
 # ── Connection helper ─────────────────────────────────────────────────────────
 
