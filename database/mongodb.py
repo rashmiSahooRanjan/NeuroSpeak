@@ -45,7 +45,7 @@ def _make_client(uri: str) -> MongoClient:
 
 if not MONGO_URI:
     # No URI set at all → try local MongoDB first, then raise
-    MONGO_URI = 'mongodb+srv://rashmiranjansahoo730_db_user:3lQfYGjU3F23ztXk@cluster0.ty6zj2e.mongodb.net/neurospeak'
+    MONGO_URI = 'mongodb+srv://username:passsword@cluster0.ty6zj2e.mongodb.net/neurospeak'
     print("[MongoDB] No MONGO_URI set. Trying local MongoDB...")
 
 try:
